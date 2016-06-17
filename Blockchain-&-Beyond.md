@@ -14,7 +14,6 @@ October 2015 - CC-BY-NC-SA 4.0 & Move Commons
 	10- Beyond Blockchain
 	11- Cellabz
 	12- Thanks
-	13- Resources
 
 ### Preface
 
