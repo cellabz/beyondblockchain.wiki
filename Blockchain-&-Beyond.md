@@ -1,4 +1,4 @@
-October 2015 / License-CC-BY-NC-SA (Move Commons).
+October 2015 - CC-BY-NC-SA 4.0 & Move Commons
 
 #
 	0- Intro : Information Sea
@@ -474,44 +474,5 @@ Clément Epié: co-founder of Cellabz. Science and Technology Innovation Analyst
 Thank you, to our friends and collegues for their support, help and feedbacks from the start.
 
 A special Merci to Sylvia Fredriksson Alexandre & Nicolas Loubet, Kim Castelli, Hakim Amrani Montanelli, Jean Pierre Goux, Stephan Tual, Martin Pasquier, Remi Sussan, Adhisika Peiris, David Orban and many others... Thanks to Hakim Amrani Montanelli, Gabriel Plassat, Eduardo Salcedo, Silvère Mercier, Duc Ha Duong, Nicolas Toper, Julien Breitfeld and all the anonymous for the corrections and feedbacks.
-
-### 13- Resources
-
-General Introduction
-* History of Bitcoin
-* Bitcoin Registery
-
-The General Theory of Decentralized Applications, Dapps
-* Book : Blockchain, Blueprint for a New Economy, by  Melanie Swan
-* http://blockstrap.com/en/a-complete-beginners-guide-to-blockchain-technology/
-* Why Bitcoin Could Be Much More Than a Currency
-
-
-Ethereum Papers
-* White Paper by Vitalik Buterin : Smart Contract and Decentralized Application Platform
-* Yellow Paper by Gavin Wood Ethereum: A secure decentralised generalised transation ledge
-
-Network Society
-* Network Society Manifesto
-
-Social / Moral issues
-* The coming digital anarchy 
-* The Decentral Authority
-* The emergence of dynamic ownership
-* A new operating model for government
-    
-Business / Tech Issues
-* Demain les entreprises autonomes
-* (1/2) : au coeur de bitcoin, de Rémi Sussan, 
-* (2/2) : vers des transactions intègres ? , de Rémi Sussan
-* Where is Bitcoin 2.0 Heading?
-* How Blockchain Technology Could Revolutionize the $1.1 Trillion Insurance Industry
-* The Internet Of Someone Else’s Things
-* Blockchains and the Internet of Things: The future of Cryptocurrency
-
-Education / Hackaton
-* Khanacademy    
-* Blockchain University 
-* Hackcoin
 
 ### FIN
