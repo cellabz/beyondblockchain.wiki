@@ -1,5 +1,5 @@
 ## Cellabz / Report / Blockchain & Beyond
-Version5-October 2015 / Github-201604150233 / License-CC-By-Nc-Sa (Move Commons).
+October 2015 / License-CC-BY-NC-SA (Move Commons).
 
 #
 	0- Intro : Information Sea
