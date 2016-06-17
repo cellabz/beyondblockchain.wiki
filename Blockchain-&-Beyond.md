@@ -1,4 +1,3 @@
-## Cellabz / Report / Blockchain & Beyond
 October 2015 / License-CC-BY-NC-SA (Move Commons).
 
 #
