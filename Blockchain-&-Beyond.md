@@ -18,7 +18,7 @@ October 2015 / License-CC-BY-NC-SA (Move Commons).
 
 ### Preface
 
-This report, part of the work CELLABZ is doing on exploring and working with emerging technologies, multi-disciplinary teams and labs,  is focusing on the Blockchain  technology. http://bit.ly/beyondblockchain
+This [report] (http://bit.ly/beyondblockchain), part of the work CELLABZ is doing on exploring and working with emerging technologies, multi-disciplinary teams and labs,  is focusing on the Blockchain  technology. 
 
 Bitcoin, the crypto-currency, known for allowing direct transfer of money between individuals, without relying on a bank, as been gaining popularity and publicity over the years. Still a lot of people haven' t heard of it or taken the time to go deeper into understanding the underlying technology making it possible, the Blockchain and its potential transformations onto the world. As we will see, the real innovation comes from its distributed, consensus based and transparent protocol, allowing trusted parties to echange information between each others, without an intermediary or central autority like a bank, company, lawyer or government, controlling or being needed to regulate it .
 
