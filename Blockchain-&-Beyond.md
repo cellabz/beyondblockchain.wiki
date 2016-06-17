@@ -463,13 +463,11 @@ _improve the solutions, and pass them on._" -- Richard P. Feynman
 
 ### 11- Cellabz
 
-Cellabz is ...
-
 **OUR TEAM**
 
-Nicolas Loubet. Co-Founder Cellabz, Bluenod, Knowtex, Umaps. +5 years expertise in project, community bootstraping & management. Helping teams to deploy learn and prototype formats around Documentation, Hyper-networking and implementation, across multiple fields and industries.
+Nicolas Loubet: co-founder of Cellabz, Bluenod, Knowtex, Umaps. +5 years expertise in project, community bootstraping & management. Helping teams to deploy learn and prototype formats around Documentation, Hyper-networking and implementation, across multiple fields and industries.
 
-Clément Epié. Co-Founder Cellabz. Science and Technology Innovation Analyst for +10 years. R&D/ Investment advisor and consultant for Startups, Corporations, Universities, Governements, VC, Communities. Helping teams and individual from different organizations and disciplines, to collaborate into building next gen innovations.
+Clément Epié: co-founder of Cellabz. Science and Technology Innovation Analyst for +10 years. R&D/ Investment advisor and consultant for Startups, Corporations, Universities, Governements, VC, Communities. Helping teams and individual from different organizations and disciplines, to collaborate into building next gen innovations.
 	
 ### 12- Thanks
 
